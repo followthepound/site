@@ -1,0 +1,30 @@
+{
+ "ipsa-21_22": {
+  "checked_at": "2026-12-06T10:07:48Z",
+  "status": "unchanged"
+ },
+ "ipsa-22_23": {
+  "checked_at": "2026-12-06T10:07:48Z",
+  "status": "unchanged"
+ },
+ "ipsa-23_24": {
+  "checked_at": "2026-12-06T10:07:48Z",
+  "status": "unchanged"
+ },
+ "ipsa-24_25": {
+  "checked_at": "2026-12-06T10:07:48Z",
+  "status": "unchanged"
+ },
+ "ipsa-25_26": {
+  "checked_at": "2026-12-06T10:07:48Z",
+  "status": "unchanged"
+ },
+ "ipsa-salary-rates": {
+  "checked_at": "2026-12-06T10:07:48Z",
+  "status": "updated"
+ },
+ "ministerial-salaries": {
+  "checked_at": "2026-12-06T10:07:48Z",
+  "status": "updated"
+ }
+}

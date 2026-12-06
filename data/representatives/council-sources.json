@@ -1,0 +1,301 @@
+{
+ "legal_basis": "Local Authorities (Members' Allowances) (England) Regulations 2003, regulation 15: every council publishes, each year, the total paid to each councillor under each heading of its members' allowances scheme.",
+ "councils": [
+  {
+   "id": "cambridgeshire",
+   "name": "Cambridgeshire County Council",
+   "type": "county",
+   "landing": "https://www.cambridgeshire.gov.uk/council/county-councillors/councillors-allowances",
+   "link": "Council Members Allowances 20\\d\\d"
+  },
+  {
+   "id": "gloucestershire",
+   "name": "Gloucestershire County Council",
+   "type": "county",
+   "landing": "https://gloucestershire.gov.uk/council-and-democracy/councillors-and-committees-including-scrutiny/allowances-and-expenses-paid-to-members-of-the-council/",
+   "link": "Councillors Allowances and Expenses Payments"
+  },
+  {
+   "id": "nottinghamshire",
+   "name": "Nottinghamshire County Council",
+   "type": "county",
+   "landing": "https://www.nottinghamshire.gov.uk/council-and-democracy/councillors/allowances-expenses-conduct",
+   "link": "allowances paid|membersallowances"
+  },
+  {
+   "id": "staffordshire",
+   "name": "Staffordshire County Council",
+   "type": "county",
+   "landing": "https://www.staffordshire.gov.uk/council-and-democracy/councillors-and-committees/members-allowances",
+   "link": "^Members allowances 20\\d\\d-20\\d\\d"
+  },
+  {
+   "id": "lincolnshire",
+   "name": "Lincolnshire County Council",
+   "type": "county",
+   "landing": "https://lincolnshire.ckan.io/dataset/members-allowances",
+   "link": "\\.csv",
+   "undated": true
+  },
+  {
+   "id": "suffolk",
+   "name": "Suffolk County Council",
+   "type": "county",
+   "landing": "https://www.suffolk.gov.uk/council-and-democracy/open-data-suffolk/council-data-and-transparency/councillor-allowances",
+   "link": "allowances payments 20\\d\\d"
+  },
+  {
+   "id": "surrey",
+   "name": "Surrey County Council",
+   "type": "county",
+   "landing": "https://www.surreycc.gov.uk/council-and-democracy/councillors-and-committees/members-allowances",
+   "link": "allowances and expenses 20\\d\\d to 20\\d\\d",
+   "exclude": "\\.pdf"
+  },
+  {
+   "id": "warwickshire",
+   "name": "Warwickshire County Council",
+   "type": "county",
+   "landing": "https://www.warwickshire.gov.uk/membersallowances",
+   "link": "Members allowances 20\\d\\d",
+   "follow_link": "^Members Allowances 20\\d\\d"
+  },
+  {
+   "id": "birmingham",
+   "name": "Birmingham City Council",
+   "type": "city",
+   "landing": "https://www.birmingham.gov.uk/downloads/download/910/members_allowances",
+   "link": "allowances.*20\\d\\d|20\\d\\d.*allowances",
+   "follow_link": "/download/downloads/id/",
+   "blank_headings": [
+    "Special Responsibility Allowance"
+   ],
+   "county": "West Midlands"
+  },
+  {
+   "id": "bristol",
+   "name": "Bristol City Council",
+   "type": "city",
+   "landing": "https://www.bristol.gov.uk/council/councillors-and-the-lord-mayor/councillors-allowances-and-payments",
+   "link": "Statement of allowances paid",
+   "county": "Bristol"
+  },
+  {
+   "id": "sheffield",
+   "name": "Sheffield City Council",
+   "type": "city",
+   "landing": "https://sheffield.gov.uk/home/your-city-council/councillors-expenses",
+   "link": "allowances and expenses 1 April",
+   "county": "South Yorkshire"
+  },
+  {
+   "id": "newcastle",
+   "name": "Newcastle City Council",
+   "type": "city",
+   "landing": "https://newcastle.gov.uk/your-council-and-democracy/councillors-and-democracy/councillors/members-allowances",
+   "link": "Members Allowances Paid",
+   "exclude": "members-allowances-paid$",
+   "county": "Tyne and Wear"
+  },
+  {
+   "id": "leeds",
+   "name": "Leeds City Council",
+   "type": "city",
+   "landing": "https://datamillnorth.org/dataset/ep6xw/councillor-allowances-and-council-tax-summons",
+   "link": "Members%20Allowances%20\\d\\d-\\d\\d\\.pdf",
+   "short_year": true,
+   "county": "West Yorkshire"
+  },
+  {
+   "id": "bradford",
+   "name": "Bradford Council",
+   "type": "city",
+   "landing": "https://bradford.gov.uk/your-council/council-budgets-and-spending/statement-of-councillors-earnings",
+   "link": "Members Statement of Earnings for year ending",
+   "county": "West Yorkshire"
+  },
+  {
+   "id": "york",
+   "name": "City of York Council",
+   "type": "city",
+   "landing": "https://york.gov.uk/CouncillorsExpenses",
+   "link": "Allowances and expenses data for 20\\d\\d",
+   "follow_link": "download|\\.csv|\\.xlsx",
+   "area": "York",
+   "county": "North Yorkshire"
+  },
+  {
+   "id": "plymouth",
+   "name": "Plymouth City Council",
+   "type": "city",
+   "landing": "https://www.plymouth.gov.uk/members-allowances-202324",
+   "link": "^Members allowances 20\\d\\d/\\d\\d",
+   "county": "Devon"
+  },
+  {
+   "id": "leicester",
+   "name": "Leicester City Council",
+   "type": "city",
+   "landing": "https://www.data.gov.uk/dataset/37518154-d5b1-43c5-8353-9254009e353a/members-expenses-2024-2025",
+   "link": "members-expenses-2023-onwards\\.csv",
+   "undated": true,
+   "county": "Leicestershire"
+  },
+  {
+   "id": "norwich",
+   "name": "Norwich City Council",
+   "type": "city",
+   "area": "Norfolk",
+   "landing": "https://www.norwich.gov.uk/your-council-explained/how-council-run-and-who-makes-decisions/councillors-allowances",
+   "link": "^Allowances 20\\d\\d-\\d\\d",
+   "county": "Norfolk"
+  },
+  {
+   "id": "wakefield",
+   "name": "Wakefield Council",
+   "type": "city",
+   "landing": "https://www.wakefield.gov.uk/about-the-council/councillors-and-mayor/councillors-allowances",
+   "link": "^Members Expenses 20\\d\\d 20\\d\\d",
+   "exclude": "\\.pdf",
+   "county": "West Yorkshire"
+  },
+  {
+   "id": "wolverhampton",
+   "name": "City of Wolverhampton Council",
+   "type": "city",
+   "landing": "https://wolverhampton.gov.uk/your-council/councillor-allowances",
+   "link": "^Summary of Councillors Allowances 20\\d\\d-20\\d\\d",
+   "area": "Wolverhampton",
+   "county": "West Midlands"
+  },
+  {
+   "id": "portsmouth",
+   "name": "Portsmouth City Council",
+   "type": "city",
+   "landing": "https://www.portsmouth.gov.uk/services/council-and-democracy/transparency/councillor-allowances-and-expenses",
+   "link": "^Members Allowances and Expenses for 20\\d\\d - 20\\d\\d",
+   "follow_link": "\\.csv",
+   "county": "Hampshire"
+  },
+  {
+   "id": "salford",
+   "name": "Salford City Council",
+   "type": "city",
+   "landing": "https://www.salford.gov.uk/your-council/councillors/members-allowances/",
+   "link": "allowances and expenses 20\\d\\d to 20\\d\\d",
+   "county": "Greater Manchester",
+   "exclude": "/your-council/"
+  },
+  {
+   "id": "brighton-hove",
+   "name": "Brighton & Hove City Council",
+   "type": "city",
+   "landing": "https://www.brighton-hove.gov.uk/council-and-democracy/councillors-and-committees/councillors-allowances/members-allowances-year-ending-5-april-2019",
+   "link": "^Members allowances? year ending",
+   "area": "Brighton and Hove",
+   "county": "East Sussex"
+  },
+  {
+   "id": "cambridge",
+   "name": "Cambridge City Council",
+   "type": "city",
+   "landing": "https://www.cambridge.gov.uk/councillors-duties-conduct-and-allowances",
+   "link": "^Councillor allowances received 20\\d\\d",
+   "area": "Cambridgeshire",
+   "county": "Cambridgeshire"
+  },
+  {
+   "id": "southampton",
+   "name": "Southampton City Council",
+   "type": "city",
+   "landing": "https://southampton.gov.uk/council-democracy/councillors/members-allowances",
+   "link": "^Councillors' Allowances 20\\d\\d-20\\d\\d",
+   "county": "Hampshire"
+  },
+  {
+   "id": "lancaster",
+   "name": "Lancaster City Council",
+   "type": "city",
+   "area": "Lancashire",
+   "county": "Lancashire",
+   "url": "https://www.lancaster.gov.uk/assets/attach/15275/Table-of-Members-Allowances-payments-2024-25.pdf",
+   "year": "2024-25"
+  }
+ ],
+ "frameworks": [
+  {
+   "title": "Wales: every councillor's basic salary, 2026-27",
+   "basic": 21044,
+   "publisher": "Democracy and Boundary Commission Cymru, Annual Remuneration Report 2026-27",
+   "source": "https://www.dbcc.gov.wales/remuneration/02-26/annual-remuneration-report-2026-27",
+   "note": "Set nationally for all 22 Welsh councils, from 1 April 2026. Senior salaries (leader, cabinet members, committee chairs) are set in bands; the leader of the largest councils gets £78,917.",
+   "checked": "2026-11-28"
+  },
+  {
+   "title": "Scotland: every councillor's salary, 2025-26",
+   "basic": 25982,
+   "publisher": "Scottish Government: councillors' roles, conduct and pay",
+   "source": "https://www.gov.scot/policies/local-government/councillors-roles-conduct-pay/",
+   "note": "Set nationally for all 32 Scottish councils from 1 April 2025 (the latest rate on gov.scot). Leaders of Glasgow City and the City of Edinburgh get £71,519; Aberdeen City £60,791; Dundee City £50,063.",
+   "checked": "2026-11-28"
+  }
+ ],
+ "not_covered": [
+  {
+   "name": "Kent, Hampshire, Lancashire, Norfolk, Essex, Leicestershire, Derbyshire and East Sussex county councils; Manchester, Oxford, Preston and Exeter city councils",
+   "reason": "each publishes its statement, but its website refuses automated downloads from the servers that refresh this site, so the figures cannot be kept up to date automatically.",
+   "count": 12,
+   "kinds": {
+    "county": 8,
+    "city": 4
+   }
+  },
+  {
+   "name": "Devon, West Sussex and Hertfordshire county councils; Liverpool, Sunderland, Westminster and Derby city councils",
+   "reason": "no downloadable statement of the amounts paid to each councillor was found on the council's website; the statement may only be available on request.",
+   "count": 7,
+   "kinds": {
+    "county": 3,
+    "city": 4
+   }
+  },
+  {
+   "name": "Oxfordshire County Council",
+   "reason": "publishes monthly pay reports rather than an annual statement; adding them up is planned.",
+   "type": "county"
+  },
+  {
+   "name": "Worcestershire County Council",
+   "reason": "publishes the rates in its scheme, not the amounts paid to each councillor.",
+   "type": "county"
+  },
+  {
+   "name": "Nottingham City Council",
+   "reason": "its latest published statement is for 2023-24 and its PDF layout cannot be read reliably.",
+   "source": "https://www.nottinghamcity.gov.uk/your-council/about-the-council/councillors-and-leadership/nottingham-city-councillors/",
+   "type": "city"
+  },
+  {
+   "name": "Hull City Council",
+   "reason": "its PDF statement places the columns differently from one page to the next, so the amounts cannot be matched to their headings reliably.",
+   "source": "https://www.hull.gov.uk/downloads/download/9/allowances-paid-to-councillors-and-co-opted-members",
+   "type": "city"
+  },
+  {
+   "name": "Stoke-on-Trent and Canterbury city councils",
+   "reason": "their PDF statements print neither a total for each councillor nor column totals, so there is nothing to check that the columns were read correctly.",
+   "count": 2,
+   "kinds": {
+    "city": 2
+   }
+  },
+  {
+   "name": "Coventry, Gloucester and Winchester city councils",
+   "reason": "no statement newer than 2023-24 was found (Gloucester's 2024-25 link no longer works).",
+   "count": 3,
+   "kinds": {
+    "city": 3
+   }
+  }
+ ]
+}

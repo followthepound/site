@@ -1,0 +1,211 @@
+{
+ "birmingham": {
+  "checked_at": "2026-12-02T04:18:45Z",
+  "councillors": 111,
+  "source": "https://www.birmingham.gov.uk/download/downloads/id/30357/payment_of_allowances_annual_schedule_2024_to_2025.pdf",
+  "status": "updated",
+  "year": "2024-25"
+ },
+ "bradford": {
+  "checked_at": "2026-12-02T04:18:45Z",
+  "error": "could not read councillors from https://bradford.gov.uk/media/0hmhh3fa/statement-of-earnings-1st-april-2025-to-31st-march-2026.pdf (0 rows)",
+  "status": "failed_kept_previous"
+ },
+ "brighton-hove": {
+  "checked_at": "2026-12-02T04:18:45Z",
+  "councillors": 55,
+  "source": "https://www.brighton-hove.gov.uk/sites/default/files/2026-06/2025-26%20-%20Members%20Allowance%20figures.pdf",
+  "status": "updated",
+  "year": "2025-26"
+ },
+ "bristol": {
+  "checked_at": "2026-12-02T04:18:45Z",
+  "councillors": 70,
+  "source": "https://www.bristol.gov.uk/files/documents/10849-councillors-statement-of-allowances-paid-2025-2026",
+  "status": "updated",
+  "year": "2025-26"
+ },
+ "cambridge": {
+  "checked_at": "2026-12-02T04:18:45Z",
+  "councillors": 42,
+  "source": "https://www.cambridge.gov.uk/media/mdybyveh/councillor-allowances.pdf",
+  "status": "updated",
+  "year": "2025-26"
+ },
+ "cambridgeshire": {
+  "checked_at": "2026-12-02T04:18:45Z",
+  "councillors": 99,
+  "source": "https://www.cambridgeshire.gov.uk/asset-library/council-members-allowances-2025-2026.xlsx",
+  "status": "updated",
+  "year": "2025-26"
+ },
+ "canterbury": {
+  "checked_at": "2026-11-30T20:53:33Z",
+  "error": "PDF statement without a total column or column totals to check the columns against; not used",
+  "status": "failed_kept_previous"
+ },
+ "gloucester": {
+  "checked_at": "2026-11-30T20:43:05Z",
+  "error": "404 Client Error: Not Found for url: https://www.gloucester.gov.uk/media/htznfxt3/members-allowances-paid-2024-25.pdf",
+  "status": "failed_kept_previous"
+ },
+ "gloucestershire": {
+  "checked_at": "2026-12-02T04:18:45Z",
+  "councillors": 86,
+  "source": "https://gloucestershire.gov.uk/media/cwkb3vy3/councillor-allowances-and-expenses-payments-for-2025-26.pdf",
+  "status": "updated",
+  "year": "2025-26"
+ },
+ "hull": {
+  "checked_at": "2026-11-30T20:50:36Z",
+  "error": "5 rows do not add up to their total, e.g. Robinson: parts 18404.68 vs total 33128.64",
+  "status": "failed_kept_previous"
+ },
+ "lancaster": {
+  "checked_at": "2026-12-02T04:18:45Z",
+  "councillors": 62,
+  "source": "https://www.lancaster.gov.uk/assets/attach/15275/Table-of-Members-Allowances-payments-2024-25.pdf",
+  "status": "updated",
+  "year": "2024-25"
+ },
+ "leeds": {
+  "checked_at": "2026-12-02T04:18:45Z",
+  "error": "PDF statement without a total column or column totals to check the columns against; not used",
+  "status": "failed_kept_previous"
+ },
+ "leicester": {
+  "checked_at": "2026-12-02T04:18:45Z",
+  "councillors": 55,
+  "source": "https://data.leicester.gov.uk/api/explore/v2.1/catalog/datasets/members-expenses-2023-onwards/exports/csv?use_labels=true",
+  "status": "updated",
+  "year": "2024-25"
+ },
+ "lincolnshire": {
+  "checked_at": "2026-12-02T04:18:45Z",
+  "councillors": 112,
+  "source": "https://blob.datopian.com/resources/da190149-9ca0-4f1e-809c-e89e234f0637/membersallowances-lWQ0O7-20260930-kF30m1.csv",
+  "status": "updated",
+  "year": "2025-26"
+ },
+ "newcastle": {
+  "checked_at": "2026-12-02T04:18:45Z",
+  "councillors": 98,
+  "source": "https://newcastle.gov.uk/sites/default/files/Members%20Allowances%20Paid%202024-25%20final.xlsx",
+  "status": "updated",
+  "year": "2024-25"
+ },
+ "norwich": {
+  "checked_at": "2026-12-02T04:18:45Z",
+  "councillors": 43,
+  "source": "https://www.norwich.gov.uk/sites/default/files/2026-02/Members-Allowances-2024-25.pdf",
+  "status": "updated",
+  "year": "2024-25"
+ },
+ "nottingham": {
+  "checked_at": "2026-11-28T11:18:36Z",
+  "councillors": 76,
+  "source": "https://www.nottinghamcity.gov.uk/media/wqylr1ee/members-allowances-2023-24-for-publication.pdf",
+  "status": "updated",
+  "year": "2023-24"
+ },
+ "nottinghamshire": {
+  "checked_at": "2026-12-02T04:18:45Z",
+  "error": "51 councillors listed twice",
+  "status": "failed_kept_previous"
+ },
+ "oxford": {
+  "checked_at": "2026-11-30T20:47:59Z",
+  "error": "403 Client Error: Forbidden for url: https://mycouncil.oxford.gov.uk/documents/s90458/MembersAllowancesPublicNotice2526.docx.pdf",
+  "status": "failed_kept_previous"
+ },
+ "plymouth": {
+  "checked_at": "2026-12-02T04:18:45Z",
+  "councillors": 57,
+  "source": "https://www.plymouth.gov.uk/members-allowances-202526",
+  "status": "updated",
+  "year": "2025-26"
+ },
+ "portsmouth": {
+  "checked_at": "2026-12-02T04:18:45Z",
+  "councillors": 43,
+  "source": "https://data.portsmouth.gov.uk/media/tables/members-annual-remuneration-2025-2026-.csv",
+  "status": "updated",
+  "year": "2025-26"
+ },
+ "salford": {
+  "checked_at": "2026-12-02T04:18:45Z",
+  "councillors": 57,
+  "source": "https://www.salford.gov.uk/media/jospkkvl/members-pay-allowance-24-25.pdf",
+  "status": "updated",
+  "year": "2024-25"
+ },
+ "sheffield": {
+  "checked_at": "2026-12-02T04:18:45Z",
+  "councillors": 79,
+  "source": "https://sheffield.gov.uk/sites/default/files/2026-04/members_allowances_and_expenses_1_april_2025_to_31_march_2026.pdf",
+  "status": "updated",
+  "year": "2025-26"
+ },
+ "southampton": {
+  "checked_at": "2026-12-02T04:18:45Z",
+  "councillors": 55,
+  "source": "https://southampton.gov.uk/council-democracy/councillors/members-allowances/members-allowances-2025-26/",
+  "status": "updated",
+  "year": "2025-26"
+ },
+ "staffordshire": {
+  "checked_at": "2026-12-02T04:18:45Z",
+  "councillors": 115,
+  "source": "https://www.staffordshire.gov.uk/council-and-democracy/councillors-and-committees/members-allowances/members-allowances-2025-2026",
+  "status": "updated",
+  "year": "2025-26"
+ },
+ "stoke": {
+  "checked_at": "2026-11-30T20:50:36Z",
+  "error": "PDF statement without a total column or column totals to check the columns against; not used",
+  "status": "failed_kept_previous"
+ },
+ "suffolk": {
+  "checked_at": "2026-12-02T04:18:45Z",
+  "councillors": 87,
+  "error": "columns do not add up to the printed totals, e.g. Travel and Subsistence Loss Expenses: rows 25108.51 vs printed 0.0",
+  "source": "https://www.suffolk.gov.uk/asset-library/councillor-assets/Statement-of-Accounts-2025-2026.pdf",
+  "status": "failed_kept_previous",
+  "year": "2025-26"
+ },
+ "surrey": {
+  "checked_at": "2026-12-02T04:18:45Z",
+  "councillors": 87,
+  "source": "https://www.surreycc.gov.uk/council-and-democracy/councillors-and-committees/members-allowances/allowances-2021-2022",
+  "status": "updated",
+  "year": "2025-26"
+ },
+ "wakefield": {
+  "checked_at": "2026-12-02T04:18:45Z",
+  "councillors": 64,
+  "source": "https://www.wakefield.gov.uk/media/nvbdwegl/members-expenses-2025-2026.xlsx",
+  "status": "updated",
+  "year": "2025-26"
+ },
+ "warwickshire": {
+  "checked_at": "2026-12-02T04:18:45Z",
+  "councillors": 97,
+  "source": "https://api.warwickshire.gov.uk/documents/WCCC-428063900-2219",
+  "status": "updated",
+  "year": "2025-26"
+ },
+ "wolverhampton": {
+  "checked_at": "2026-12-02T04:18:45Z",
+  "councillors": 68,
+  "source": "https://www.wolverhampton.gov.uk/sites/default/files/2025-04/members-allowances-summary-24-25.pdf",
+  "status": "updated",
+  "year": "2024-25"
+ },
+ "york": {
+  "checked_at": "2026-12-02T04:18:45Z",
+  "councillors": 48,
+  "source": "https://data.yorkopendata.org/dataset/4c7949fe-e8f1-49aa-85d8-05120264c998/resource/8c5e41e2-195d-4376-906a-2a93936b9c47/download/councillors-2025.26.csv",
+  "status": "updated",
+  "year": "2025-26"
+ }
+}

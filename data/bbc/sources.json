@@ -1,0 +1,15 @@
+{
+  "_note": "BBC Annual Reports with the Charter pay disclosures (on-air talent and senior leaders paid more than the threshold from licence fee revenue). import_bbc_pay.py also looks for newer years on GOV.UK (laid before Parliament) and on bbc.co.uk, so a new report is picked up without editing this file. The 2016/17 annex is laid out differently (£50,000 bands centred across rows) and is not read.",
+  "annual_reports": [
+    {"year": "2025-26", "url": "https://assets.publishing.service.gov.uk/media/6a55f7fca4890e65cce64ea2/BBC_Annual_Report___Accounts_25_26_accessible__3_.pdf", "page": "https://www.gov.uk/government/publications/bbc-group-annual-report-and-accounts-for-2025-to-2026"},
+    {"year": "2024-25", "url": "https://assets.publishing.service.gov.uk/media/6876519139d0452326e28ec7/BBC_Annual_Report___Accounts_24_25_final_accessible.pdf", "page": "https://www.gov.uk/government/publications/bbc-group-annual-report-and-accounts-for-2024-to-2025"},
+    {"year": "2023-24", "url": "https://www.bbc.co.uk/aboutthebbc/documents/ara-2023-24.pdf", "page": "https://www.bbc.co.uk/aboutthebbc/reports/annualreport"},
+    {"year": "2022-23", "url": "https://www.bbc.co.uk/aboutthebbc/documents/ara-2022-23.pdf", "page": "https://www.bbc.co.uk/aboutthebbc/reports/annualreport"},
+    {"year": "2021-22", "url": "https://downloads.bbc.co.uk/aboutthebbc/reports/annualreport/ara-2021-22.pdf", "page": "https://www.bbc.co.uk/aboutthebbc/reports/annualreport"},
+    {"year": "2020-21", "url": "https://downloads.bbc.co.uk/aboutthebbc/reports/annualreport/2020-21.pdf", "page": "https://www.bbc.co.uk/aboutthebbc/reports/annualreport"},
+    {"year": "2019-20", "url": "https://downloads.bbc.co.uk/aboutthebbc/reports/annualreport/2019-20.pdf", "page": "https://www.bbc.co.uk/aboutthebbc/reports/annualreport"},
+    {"year": "2018-19", "url": "https://downloads.bbc.co.uk/aboutthebbc/reports/annualreport/2018-19.pdf", "page": "https://www.bbc.co.uk/aboutthebbc/reports/annualreport"},
+    {"year": "2017-18", "url": "https://downloads.bbc.co.uk/aboutthebbc/insidethebbc/reports/pdf/bbc_annualreport_201718.pdf", "page": "https://www.bbc.co.uk/aboutthebbc/reports/annualreport"}
+  ],
+  "expenses_page": "https://www.bbc.co.uk/aboutthebbc/reports/expenses-disclosures"
+}

@@ -1,0 +1,105 @@
+name: Build and deploy site
+# Builds the published procurement database from the raw archive (procurement-raw release)
+# and the site-wide search index, then deploys the static site to GitHub Pages.
+# If any build or validation step fails, nothing is deployed and the last good site stays live.
+on:
+  push:
+    branches: [main]
+  workflow_run:
+    workflows:
+      - "Procurement data (Contracts Finder + Find a Tender)"
+      - "Refresh HMRC receipts and Treasury spending tables"
+      - "Import FCDO underlying data"
+      - "Import official NISTA major projects"
+      - "Normalize FCDO data"
+      - "Refresh ONS public finances"
+      - "Refresh MPs' pay and business costs (IPSA)"
+    types: [completed]
+  workflow_dispatch:
+  schedule:
+    - cron: '40 */6 * * *'   # safety net: workflow_run does not always fire after long procurement runs
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      GH_TOKEN: ${{ github.token }}
+      LIVE: https://followthepound.uk
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install requests
+      - name: Download raw procurement archive
+        run: |
+          mkdir -p raw-procurement
+          gh release download procurement-raw --repo "$GITHUB_REPOSITORY" --pattern '*.ndjson.gz' --dir raw-procurement --clobber
+          ls raw-procurement | wc -l
+      - name: Previous published summary (for the shrink check)
+        run: |
+          mkdir -p data/procurement
+          if [ ! -f data/procurement/summary.json ]; then
+            curl -fsSL "$LIVE/data/procurement/summary.json" -o data/procurement/summary.json || rm -f data/procurement/summary.json
+          fi
+      - name: Build procurement database
+        run: python -u scripts/build_procurement.py --raw-dir raw-procurement
+      - name: Itemised MP claims (ipsa-claims release, one file per MP and year)
+        run: |
+          mkdir -p raw-ipsa
+          gh release download ipsa-claims --repo "$GITHUB_REPOSITORY" --pattern '*.csv.gz' --dir raw-ipsa --clobber || echo "No ipsa-claims release yet"
+          python -u scripts/build_mp_claims.py --raw-dir raw-ipsa --out data/representatives/claims
+      - name: Build search index
+        run: python -u scripts/build_search_index.py
+      - name: Assemble site
+        run: |
+          mkdir _site
+          rsync -a --exclude '.git' --exclude '.github' --exclude '.pytest_cache' --exclude '_site' \
+            --exclude 'raw-procurement' --exclude 'raw-ipsa' --exclude 'scripts' --exclude 'tests' --exclude '/pages/' --exclude '*.staging' \
+            --exclude '/data/fcdo/' ./ _site/
+          touch _site/.nojekyll
+          # Publish the large generated JSON gzipped (the browser decompresses it); summary and manifest stay plain.
+          find _site/data/procurement/notices _site/data/procurement/suppliers _site/data/procurement/buyers _site/data/search \
+            -name '*.json' ! -name 'manifest.json' -exec gzip -9n {} +
+          du -sh _site
+          du -sh _site/data/* _site/data/procurement/* | sort -h | tail -12
+      - uses: actions/upload-pages-artifact@v3
+        with: {path: _site}
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
+  verify:
+    needs: deploy
+    runs-on: ubuntu-latest
+    env:
+      LIVE: https://followthepound.uk
+    steps:
+      - name: Check the live site serves the published data
+        run: |
+          sleep 60
+          set -e
+          m=$(curl -fsSL "$LIVE/data/procurement/summary.json?$(date +%s)" | python3 -c "import json,sys; print(max(x['month'] for x in json.load(sys.stdin)['months']))")
+          echo "latest month $m"
+          curl -fsSL -D h.txt "$LIVE/data/procurement/notices/$m.json.gz" -o n.gz
+          grep -i -E '^(content-type|content-encoding)' h.txt || true
+          (gunzip -c n.gz 2>/dev/null || cat n.gz) | python3 -c "import json,sys; print('rows', len(json.load(sys.stdin)['rows']))"
+          curl -fsSL "$LIVE/data/search/manifest.json" | python3 -c "import json,sys; print('search files', len(json.load(sys.stdin)['files']))"
+          curl -fsSL "$LIVE/" | grep -q 'global-search.js' && echo "home page ok"
+          curl -fsSL "$LIVE/contracts.html" | grep -q 'procurement.js' && echo "contracts page ok"
+          f=$(curl -fsSL "$LIVE/data/representatives/mps-index.json" | python3 -c "import json,sys; print(json.load(sys.stdin)['years'][0]['file'])")
+          id=$(curl -fsSL "$LIVE/$f" | python3 -c "import json,sys; d=json.load(sys.stdin); print(d['year'] + '/' + next(m['id'] for m in d['mps'] if m.get('claims')))")
+          curl -fsSL "$LIVE/data/representatives/claims/$id.json" | python3 -c "import json,sys; print('MP claim lines', len(json.load(sys.stdin)['rows']))" \
+            || echo "::warning::No itemised MP claims published yet ($id)"

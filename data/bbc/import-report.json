@@ -1,0 +1,146 @@
+{
+ "run": "2026-12-06T20:16:42+00:00",
+ "pay": [
+  {
+   "year": "2025-26",
+   "on_air": 70,
+   "off_air": 130,
+   "notes": []
+  },
+  {
+   "year": "2024-25",
+   "on_air": 67,
+   "off_air": 110,
+   "notes": []
+  },
+  {
+   "year": "2023-24",
+   "on_air": 67,
+   "off_air": 88,
+   "notes": []
+  },
+  {
+   "year": "2022-23",
+   "on_air": 68,
+   "off_air": 67,
+   "notes": []
+  },
+  {
+   "year": "2021-22",
+   "on_air": 74,
+   "off_air": 105,
+   "notes": []
+  },
+  {
+   "year": "2020-21",
+   "on_air": 72,
+   "off_air": 113,
+   "notes": []
+  },
+  {
+   "year": "2019-20",
+   "on_air": 75,
+   "off_air": 108,
+   "notes": [
+    "on-air: no pay band printed for Joanna Gosling",
+    "on-air: no pay band printed for Fergal Keane",
+    "on-air: no pay band printed for Steve Lamacq"
+   ]
+  },
+  {
+   "year": "2018-19",
+   "on_air": 75,
+   "off_air": 106,
+   "notes": [
+    "on-air: no pay band printed for John Humphrys",
+    "on-air: no pay band printed for Justin Webb",
+    "on-air: no pay band printed for Charlie Stayt",
+    "on-air: no pay band printed for Simon Jack",
+    "on-air: no pay band printed for Sarah Smith",
+    "on-air: no pay band printed for Orla Guerin"
+   ]
+  },
+  {
+   "year": "2017-18",
+   "on_air": 64,
+   "off_air": 92,
+   "notes": [
+    "on-air: no pay band printed for Justin Webb",
+    "on-air: no pay band printed for Amol Rajan",
+    "on-air: no pay band printed for Mark Easton",
+    "on-air: no pay band printed for James Naughtie",
+    "on-air: no pay band printed for John Simpson",
+    "on-air: no pay band printed for Fergal Keane",
+    "on-air: no pay band printed for John Pienaar",
+    "on-air: no pay band printed for Sarah Smith",
+    "on-air: no pay band printed for John McEnroe"
+   ]
+  }
+ ],
+ "expenses": [
+  {
+   "quarter": "2025-26 Q1",
+   "kind": "expenses",
+   "rows": 2108,
+   "unread": 0,
+   "examples": []
+  },
+  {
+   "quarter": "2024-25 Q4",
+   "kind": "expenses",
+   "rows": 507,
+   "unread": 0,
+   "examples": []
+  },
+  {
+   "quarter": "2024-25 Q4",
+   "kind": "central bookings",
+   "rows": 1844,
+   "unread": 0,
+   "examples": []
+  },
+  {
+   "quarter": "2024-25 Q3",
+   "kind": "expenses",
+   "rows": 648,
+   "unread": 0,
+   "examples": []
+  },
+  {
+   "quarter": "2024-25 Q3",
+   "kind": "central bookings",
+   "rows": 1493,
+   "unread": 0,
+   "examples": []
+  },
+  {
+   "quarter": "2024-25 Q2",
+   "kind": "expenses",
+   "rows": 633,
+   "unread": 0,
+   "examples": []
+  },
+  {
+   "quarter": "2024-25 Q2",
+   "kind": "central bookings",
+   "rows": 1425,
+   "unread": 0,
+   "examples": []
+  },
+  {
+   "quarter": "2024-25 Q1",
+   "kind": "expenses",
+   "rows": 632,
+   "unread": 0,
+   "examples": []
+  },
+  {
+   "quarter": "2024-25 Q1",
+   "kind": "central bookings",
+   "rows": 1294,
+   "unread": 0,
+   "examples": []
+  }
+ ],
+ "errors": []
+}

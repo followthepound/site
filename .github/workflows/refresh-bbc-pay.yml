@@ -1,0 +1,49 @@
+name: Refresh BBC pay and expenses
+on:
+  schedule:
+    - cron: '10 7 * * 2'
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/import_bbc_pay.py'
+      - 'scripts/import_bbc_photos.py'
+      - 'scripts/bbc_pay_parse.py'
+      - 'data/bbc/sources.json'
+      - '.github/workflows/refresh-bbc-pay.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: bbc-pay-${{ github.ref_name }}
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install requests && (command -v pdftotext || sudo apt-get install -y -q poppler-utils)
+      - run: python -m unittest tests.test_bbc_pay -v
+      - run: python -u scripts/import_bbc_pay.py
+      - name: Openly licensed photos (Wikidata / Wikimedia Commons)
+        if: always()
+        run: python -u scripts/import_bbc_photos.py
+      - name: Publish
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # Re-apply this run's output files on top of the latest branch tip, so a newer commit is never rebased over.
+          mkdir -p /tmp/out && cp data/bbc/pay.json data/bbc/expenses.json data/bbc/photos.json data/bbc/import-report.json /tmp/out/ 2>/dev/null || true
+          for i in 1 2 3 4; do
+            git fetch -q origin "$GITHUB_REF_NAME" && git reset -q --hard FETCH_HEAD
+            cp /tmp/out/* data/bbc/ 2>/dev/null || true
+            git add data/bbc
+            if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+            git commit -q -m "data: refresh BBC pay and expenses"
+            git push -q origin "HEAD:$GITHUB_REF_NAME" && exit 0
+            sleep $((i*10))
+          done
+          exit 1
