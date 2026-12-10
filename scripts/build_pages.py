@@ -167,7 +167,7 @@ def page_html(page, body):
         f'{nav}\n'
         '<div class="layout">'
         f'<main>{intro}\n{body.strip()}\n'
-        '<p class="small">Prototype v0.2 · Sources must be independently verified before figures are published · '
+        '<p class="small">Sources must be independently verified before figures are published · '
         'Visitor counts use cookie-free Cloudflare Web Analytics; no personal data is stored</p></main>\n'
         '</div>\n'
         f'{scripts}{ANALYTICS}</body></html>\n'
