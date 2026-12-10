@@ -1,5 +1,37 @@
 [
  {
+  "finished_at": "2026-12-10T21:00:53Z",
+  "mode": "daily",
+  "requests": 51,
+  "sources": {
+   "contracts-finder": {
+    "changed": 0,
+    "days_complete": 7,
+    "days_failed": 0,
+    "days_partial": 1,
+    "errors": [],
+    "new": 132,
+    "pages": 15,
+    "quarantined": 0,
+    "releases_fetched": 923,
+    "unchanged": 791
+   },
+   "find-a-tender": {
+    "changed": 0,
+    "days_complete": 7,
+    "days_failed": 0,
+    "days_partial": 1,
+    "errors": [],
+    "new": 514,
+    "pages": 35,
+    "quarantined": 0,
+    "releases_fetched": 2954,
+    "unchanged": 2440
+   }
+  },
+  "started_at": "2026-12-10T20:57:03Z"
+ },
+ {
   "finished_at": "2026-12-10T09:04:58Z",
   "mode": "backfill",
   "requests": 7,
