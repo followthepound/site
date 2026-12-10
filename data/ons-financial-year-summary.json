@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "publisher": "Office for National Statistics",
-  "generated_from": "2026-12-08T21:32:34.545808+00:00",
+  "generated_from": "2026-12-10T00:19:39.159804+00:00",
   "year_definition": "UK financial year: 1 April to 31 March",
   "note": "ANBV/ANLP measure central government CURRENT receipts/expenditure, not total public sector income/spending. Do not subtract them to infer fiscal deficit. HF6X is a debt ratio, not a sum. Incomplete years are flagged.",
   "series": {
