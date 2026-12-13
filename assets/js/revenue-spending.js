@@ -23,17 +23,17 @@
     const ns = 'http://www.w3.org/2000/svg', svg = document.createElementNS(ns, 'svg');
     svg.setAttribute('viewBox', `0 0 ${w} ${h + 30}`); svg.setAttribute('width', '100%'); svg.setAttribute('role', 'img'); svg.setAttribute('aria-label', label);
     const bw = (w - pad) / points.length, zero = pad / 2 + (max / span) * h;
-    const top = document.createElementNS(ns, 'text'); top.setAttribute('x', 0); top.setAttribute('y', 12); top.setAttribute('fill', '#b9c7d9'); top.setAttribute('font-size', '12'); top.textContent = 'max ' + fmt(max); svg.append(top);
+    const top = document.createElementNS(ns, 'text'); top.setAttribute('x', 0); top.setAttribute('y', 12); top.style.fill = 'var(--chart-text)'; top.setAttribute('font-size', '12'); top.textContent = 'max ' + fmt(max); svg.append(top);
     points.forEach(([lab, v, dim], i) => {
       const x = pad + i * bw;
       if (v != null) {
         const r = document.createElementNS(ns, 'rect'), y = v >= 0 ? zero - (v / span) * h : zero, hh = Math.abs(v / span) * h;
         r.setAttribute('x', x + 1); r.setAttribute('y', y); r.setAttribute('width', Math.max(1, bw - 2)); r.setAttribute('height', Math.max(0.5, hh));
-        r.setAttribute('fill', dim ? '#4f7fa6' : v >= 0 ? '#7ac5ff' : '#f2a65a');
+        r.style.fill = dim ? 'var(--chart-dim)' : v >= 0 ? 'var(--chart-1)' : 'var(--chart-neg)';
         const t = document.createElementNS(ns, 'title'); t.textContent = lab + ': ' + fmt(v); r.append(t); svg.append(r);
       }
       if (i % Math.ceil(points.length / 8) === 0) {
-        const t = document.createElementNS(ns, 'text'); t.setAttribute('x', x); t.setAttribute('y', h + 24); t.setAttribute('fill', '#b9c7d9'); t.setAttribute('font-size', '12'); t.textContent = lab; svg.append(t);
+        const t = document.createElementNS(ns, 'text'); t.setAttribute('x', x); t.setAttribute('y', h + 24); t.style.fill = 'var(--chart-text)'; t.setAttribute('font-size', '12'); t.textContent = lab; svg.append(t);
       }
     });
     return svg;

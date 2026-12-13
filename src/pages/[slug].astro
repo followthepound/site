@@ -1,0 +1,25 @@
+---
+// Every module page: the shared frame around src/fragments/<slug>.html.
+import Base from '../layouts/Base.astro';
+import { PAGES, pageBody, sections } from '../lib/site';
+
+export function getStaticPaths() {
+  return PAGES.filter((p) => p.slug !== 'index').map((page) => ({ params: { slug: page.slug }, props: { page } }));
+}
+const { page } = Astro.props;
+const toc = sections(page.slug);
+---
+<Base slug={page.slug} title={page.title} lead={page.lead} scripts={page.scripts}>
+  <div class="page-intro">
+    <p class="eyebrow">{page.group}</p>
+    <h1>{page.title}</h1>
+    {page.lead && <p class="lead">{page.lead}</p>}
+  </div>
+  {toc.length > 2 && (
+    <nav class="on-this-page" aria-label="On this page">
+      <strong>On this page</strong>
+      <ul>{toc.map((s) => <li><a href={`#${s.id}`} set:html={s.title} /></li>)}</ul>
+    </nav>
+  )}
+  <div class="page-body" set:html={pageBody(page.slug)} />
+</Base>

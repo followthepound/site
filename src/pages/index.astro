@@ -1,0 +1,63 @@
+---
+// Homepage: hero with the site search and the latest tax total, then src/fragments/index.html.
+import { readFileSync } from 'node:fs';
+import Base from '../layouts/Base.astro';
+import Search from '../components/Search.astro';
+import { pageBody } from '../lib/site';
+
+// Headline figures come from the committed HMRC receipts table (refreshed daily by refresh-official-tables.yml).
+const hmrc = JSON.parse(readFileSync('data/hmrc/receipts.json', 'utf8'));
+const annual = (name: string) => hmrc.taxes.find((t: any) => t.name === name)?.annual ?? [];
+const totalRow = annual('Total HMRC Receipts').at(-1);
+const year: string = totalRow?.[0];
+const valueIn = (name: string) => (annual(name).find((r: any) => r[0] === year) ?? [])[1] ?? 0;
+const bn = (m: number) => `£${(m / 1000).toFixed(1)}bn`;
+const total = totalRow?.[1] ?? 0;
+const top = ['Income Tax', 'National Insurance Contributions', 'Value Added Tax', 'Corporation Tax']
+  .map((name) => ({ name, label: { 'National Insurance Contributions': 'National Insurance', 'Value Added Tax': 'VAT' }[name] ?? name, value: valueIn(name) }));
+const rest = total - top.reduce((s, t) => s + t.value, 0);
+const bars = [...top, { name: 'other', label: 'Everything else', value: rest }];
+const maxBar = Math.max(...bars.map((b) => b.value));
+const pence = Math.round((100 * (total - rest)) / total);
+const [y, m] = String(hmrc.latest_month).split('-');
+const latest = new Date(Number(y), Number(m) - 1, 1).toLocaleDateString('en-GB', { month: 'long', year: 'numeric' });
+---
+<Base slug="index" heroSearch>
+  <section class="home-hero">
+    <div class="home-hero-text">
+      <p class="eyebrow">Independent · Official data only · All four nations</p>
+      <h1>Follow your tax pounds, from your payslip to who gets paid.</h1>
+      <p class="lead">Where the money comes from, where it goes, and which organisations and people it is finally paid to. Every figure links back to its official source.</p>
+      <Search big />
+    </div>
+    {total > 0 && (
+      <div class="stat-card">
+        <p class="stat-label">HMRC tax receipts, {year}</p>
+        <p class="stat-value">{bn(total)}</p>
+        <p class="stat-note">Income Tax and National Insurance alone brought in {bn(top[0].value + top[1].value)} of it.</p>
+        <a href="./tax-receipts.html">See every tax, month by month →</a>
+      </div>
+    )}
+  </section>
+  <Fragment set:html={pageBody('index').split('<div class="home-columns">')[0]} />
+  {total > 0 && (
+    <section class="band" aria-labelledby="where-from">
+      <div class="band-inner">
+        <div class="band-text">
+          <h2 id="where-from">Where {bn(total)} came from</h2>
+          <p>The four biggest taxes raised {pence}p of every pound HMRC collected in {year}.</p>
+          <p class="small">Source: <a href={hmrc.page}>HMRC tax receipts and National Insurance contributions for the UK</a>, data to {latest}.</p>
+        </div>
+        <ul class="hbars" aria-label={`HMRC receipts ${year} by tax`}>
+          {bars.map((b) => (
+            <li class:list={{ other: b.name === 'other' }}>
+              <span class="hbar-label">{b.label}</span><span class="hbar-value">{bn(b.value)}</span>
+              <span class="hbar-track" aria-hidden="true"><span class="hbar-fill" style={`width:${((100 * b.value) / maxBar).toFixed(1)}%`}></span></span>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  )}
+  <Fragment set:html={'<div class="home-columns">' + pageBody('index').split('<div class="home-columns">')[1]} />
+</Base>

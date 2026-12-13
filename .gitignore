@@ -11,3 +11,6 @@ data/search/
 _site/
 raw-ipsa/
 data/representatives/claims/
+node_modules/
+dist/
+.astro/

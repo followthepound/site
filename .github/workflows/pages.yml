@@ -38,6 +38,12 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: '3.12'}
       - run: pip install requests
+      - uses: actions/setup-node@v4
+        with: {node-version: '22', cache: npm}
+      - name: Build the HTML pages (Astro)
+        run: |
+          npm ci --no-audit --no-fund
+          npm run build
       - name: Download raw procurement archive
         run: |
           mkdir -p raw-procurement
@@ -61,9 +67,13 @@ jobs:
       - name: Assemble site
         run: |
           mkdir _site
+          # Static files from the repository (data/, assets/, database/, docs/), then the pages Astro built.
           rsync -a --exclude '.git' --exclude '.github' --exclude '.pytest_cache' --exclude '_site' \
-            --exclude 'raw-procurement' --exclude 'raw-ipsa' --exclude 'scripts' --exclude 'tests' --exclude '/pages/' --exclude '*.staging' \
-            --exclude '/data/fcdo/' ./ _site/
+            --exclude 'raw-procurement' --exclude 'raw-ipsa' --exclude 'scripts' --exclude 'tests' --exclude '*.staging' \
+            --exclude '/data/fcdo/' --exclude '/src/' --exclude '/dist/' --exclude '/node_modules/' --exclude '/.astro/' \
+            --exclude '/package.json' --exclude '/package-lock.json' --exclude '/astro.config.mjs' --exclude '/tsconfig.json' ./ _site/
+          rsync -a dist/ _site/
+          test -f _site/index.html && test -f _site/contracts.html && test -f _site/assets/js/page-map.js
           touch _site/.nojekyll
           # Publish the large generated JSON gzipped (the browser decompresses it); summary and manifest stay plain.
           find _site/data/procurement/notices _site/data/procurement/suppliers _site/data/procurement/buyers _site/data/search \

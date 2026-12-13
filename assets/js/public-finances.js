@@ -39,7 +39,7 @@ async function loadONS(){
    const min=Math.floor(Math.min(...values)/10)*10,max=Math.ceil(Math.max(...values)/10)*10,span=Math.max(1,max-min);
    const ns='http://www.w3.org/2000/svg',svg=document.createElementNS(ns,'svg');
    svg.setAttribute('viewBox','0 0 '+w+' '+h);svg.setAttribute('width','100%');
-   const poly=document.createElementNS(ns,'polyline');poly.setAttribute('fill','none');poly.setAttribute('stroke','#7ac5ff');poly.setAttribute('stroke-width','3');
+   const poly=document.createElementNS(ns,'polyline');poly.setAttribute('fill','none');poly.style.stroke='var(--chart-1)';poly.setAttribute('stroke-width','3');
    poly.setAttribute('points',recent.map((o,i)=>(pad+i*(w-2*pad)/Math.max(1,recent.length-1))+','+(h-pad-(o.value-min)*(h-2*pad)/span)).join(' '));
    svg.appendChild(poly);chart.appendChild(svg);
    const note=document.createElement('p');note.className='small';note.textContent='Last '+recent.length+' months · '+recent[0].period+'–'+latest.period+' · '+min+'–'+max+'% GDP';chart.appendChild(note);

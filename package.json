@@ -1,0 +1,13 @@
+{
+  "name": "followthepound-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "astro build",
+    "dev": "astro dev",
+    "check-pages": "node scripts/check_pages.mjs"
+  },
+  "dependencies": {
+    "astro": "^7.5.1"
+  }
+}

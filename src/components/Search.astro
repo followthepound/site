@@ -1,0 +1,13 @@
+---
+// The site-wide search box (behaviour in assets/js/global-search.js). Big on the homepage, compact elsewhere.
+const { big = false } = Astro.props;
+---
+<div class:list={['search-wrap', { 'search-big': big }]} id="global-search-wrap">
+  <label for="global-search" class={big ? '' : 'visually-hidden'}>Search contracts, suppliers, councils, MPs, taxes and aid</label>
+  <div class="search-box">
+    <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16.5 16.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    <input id="global-search" type="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="global-suggestions" autocomplete="off" placeholder={big ? 'Try HS2, Capita, Leeds, VAT, Ukraine' : 'Search the site'} />
+  </div>
+  <div id="global-suggestions" class="suggestions" role="listbox"></div>
+  <p id="global-status" class="small" role="status"></p>
+</div>

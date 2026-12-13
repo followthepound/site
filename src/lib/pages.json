@@ -1,0 +1,200 @@
+{
+ "menus": [
+  "Where it comes from",
+  "Where it goes",
+  "Who receives it",
+  "The whole picture"
+ ],
+ "common_scripts": [
+  "nav.js",
+  "page-map.js",
+  "router.js",
+  "global-search.js",
+  "table-download.js"
+ ],
+ "pages": [
+  {
+   "slug": "index",
+   "nav": "Home",
+   "title": "Follow your tax pounds",
+   "scripts": [],
+   "group": null
+  },
+  {
+   "slug": "tax-receipts",
+   "nav": "Tax receipts",
+   "title": "Tax receipts",
+   "lead": "What HMRC collects, tax by tax, month by month and year by year.",
+   "scripts": [
+    "revenue-spending.js",
+    "hmrc-revenue.js"
+   ],
+   "group": "Where it comes from"
+  },
+  {
+   "slug": "calculator",
+   "nav": "Tax calculator",
+   "title": "Your Income Tax and National Insurance",
+   "lead": "Work out roughly what you pay and see how it splits across public services.",
+   "scripts": [
+    "calculator.js"
+   ],
+   "group": "Where it comes from"
+  },
+  {
+   "slug": "council-tax",
+   "nav": "Council Tax",
+   "title": "Council Tax",
+   "lead": "Council Tax bills in England by council and band.",
+   "scripts": [
+    "local-government.js"
+   ],
+   "group": "Where it comes from"
+  },
+  {
+   "slug": "spending",
+   "nav": "Spending",
+   "title": "Public spending by function",
+   "lead": "What the state spends on health, education, defence, pensions and every other function.",
+   "scripts": [
+    "revenue-spending.js"
+   ],
+   "group": "Where it goes"
+  },
+  {
+   "slug": "regions",
+   "nav": "Regions",
+   "title": "Spending by nation and region",
+   "lead": "How identifiable public spending is shared between the four nations and the English regions.",
+   "scripts": [
+    "revenue-spending.js",
+    "four-nations.js"
+   ],
+   "group": "Where it goes"
+  },
+  {
+   "slug": "welfare",
+   "nav": "Welfare",
+   "title": "Benefits and pensions",
+   "lead": "Benefit spending and caseloads from 1948-49 to the latest forecast.",
+   "scripts": [
+    "revenue-spending.js"
+   ],
+   "group": "Where it goes"
+  },
+  {
+   "slug": "nhs",
+   "nav": "NHS",
+   "title": "NHS spending",
+   "lead": "NHS trust accounts in England, payments to GP practices in Scotland and NHS Wales spending by condition.",
+   "scripts": [
+    "nhs-trusts.js",
+    "nhs-wales.js",
+    "scotland-gp.js"
+   ],
+   "group": "Where it goes"
+  },
+  {
+   "slug": "council-spending",
+   "nav": "Council spending",
+   "title": "Council spending",
+   "lead": "What each council in England and Wales spends on each service.",
+   "scripts": [
+    "council-spending.js",
+    "council-spending-wales.js"
+   ],
+   "group": "Where it goes"
+  },
+  {
+   "slug": "grants",
+   "nav": "Grants",
+   "title": "Government grants",
+   "lead": "Grant schemes, the departments that run them and the organisations that receive the money.",
+   "scripts": [
+    "grants.js"
+   ],
+   "group": "Where it goes"
+  },
+  {
+   "slug": "overseas-aid",
+   "nav": "Overseas aid",
+   "title": "Overseas aid",
+   "lead": "UK official development assistance by country, agency, sector and project.",
+   "scripts": [
+    "fcdo-breakdown.js",
+    "fcdo-projects.js"
+   ],
+   "group": "Where it goes"
+  },
+  {
+   "slug": "major-projects",
+   "nav": "Major projects",
+   "title": "Government major projects",
+   "lead": "The biggest government projects: what they cost, when they are due and how they are going.",
+   "scripts": [
+    "major-projects.js"
+   ],
+   "group": "Where it goes"
+  },
+  {
+   "slug": "contracts",
+   "nav": "Contracts",
+   "title": "Public contracts",
+   "lead": "Who the public sector buys from: contract notices, awards, suppliers and buyers.",
+   "scripts": [
+    "procurement.js"
+   ],
+   "group": "Who receives it"
+  },
+  {
+   "slug": "civil-service-pay",
+   "nav": "Civil Service pay",
+   "title": "Civil Service pay",
+   "lead": "Staff numbers and pay in each government department.",
+   "scripts": [
+    "civil-service-pay.js"
+   ],
+   "group": "Who receives it"
+  },
+  {
+   "slug": "representatives-pay",
+   "nav": "MPs’ and councillors’ pay",
+   "title": "MPs’ and councillors’ pay",
+   "lead": "What MPs are paid and claim for their offices and staff, and the allowances councillors receive.",
+   "scripts": [
+    "representatives-pay.js"
+   ],
+   "group": "Who receives it"
+  },
+  {
+   "slug": "bbc-pay",
+   "nav": "BBC pay",
+   "title": "BBC pay",
+   "lead": "BBC presenters and senior leaders paid more than £178,000 from the licence fee, and the expenses its senior leaders claim.",
+   "scripts": [
+    "bbc-pay.js"
+   ],
+   "group": "Who receives it"
+  },
+  {
+   "slug": "public-finances",
+   "nav": "Public finances",
+   "title": "Public sector finances",
+   "lead": "The whole picture from the ONS: receipts, spending, borrowing and debt.",
+   "scripts": [
+    "public-finances.js"
+   ],
+   "group": "The whole picture"
+  },
+  {
+   "slug": "sources",
+   "nav": "Sources",
+   "title": "Data sources and methodology",
+   "lead": "Where every figure comes from, how often it is refreshed and what is not covered yet.",
+   "scripts": [
+    "sources.js"
+   ],
+   "group": "The whole picture"
+  }
+ ]
+}
