@@ -1,31 +1,27 @@
 {
  "coverage": {
   "contracts-finder": {
-   "complete_days": 2907,
+   "complete_days": 2908,
    "earliest_complete": "2019-01-01",
    "endpoint": "https://www.contractsfinder.service.gov.uk/Published/Notices/OCDS/Search",
    "failed_days": [],
    "floor": "2019-01-01",
    "label": "Contracts Finder",
-   "latest_complete": "2026-12-16",
-   "partial_days": [
-    "2026-12-17"
-   ],
-   "releases_listed": 607615,
+   "latest_complete": "2026-12-17",
+   "partial_days": [],
+   "releases_listed": 607722,
    "window_basis": "publication date"
   },
   "find-a-tender": {
-   "complete_days": 2176,
+   "complete_days": 2177,
    "earliest_complete": "2021-01-01",
    "endpoint": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages",
    "failed_days": [],
    "floor": "2021-01-01",
    "label": "Find a Tender",
-   "latest_complete": "2026-12-16",
-   "partial_days": [
-    "2026-12-17"
-   ],
-   "releases_listed": 366243,
+   "latest_complete": "2026-12-17",
+   "partial_days": [],
+   "releases_listed": 366625,
    "window_basis": "last-updated date"
   }
  },
@@ -20383,11 +20379,11 @@
      "window_end": "2026-12-17T00:00:00Z"
     },
     "2026-12-17": {
-     "fetched_at": "2026-12-17T11:43:38Z",
-     "pages": 1,
-     "releases": 34,
-     "status": "partial",
-     "window_end": "2026-12-17T11:43:38Z"
+     "fetched_at": "2026-12-18T05:57:53Z",
+     "pages": 2,
+     "releases": 141,
+     "status": "complete",
+     "window_end": "2026-12-18T00:00:00Z"
     }
    }
   },
@@ -35626,14 +35622,14 @@
      "window_end": "2026-12-17T00:00:00Z"
     },
     "2026-12-17": {
-     "fetched_at": "2026-12-17T11:46:43Z",
-     "pages": 2,
-     "releases": 182,
-     "status": "partial",
-     "window_end": "2026-12-17T11:46:43Z"
+     "fetched_at": "2026-12-18T05:57:57Z",
+     "pages": 6,
+     "releases": 564,
+     "status": "complete",
+     "window_end": "2026-12-18T00:00:00Z"
     }
    }
   }
  },
- "updated_at": "2026-12-17T23:58:16Z"
+ "updated_at": "2026-12-18T05:58:15Z"
 }
