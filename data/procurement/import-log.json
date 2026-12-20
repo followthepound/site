@@ -1,5 +1,37 @@
 [
  {
+  "finished_at": "2026-12-20T23:56:31Z",
+  "mode": "backfill",
+  "requests": 0,
+  "sources": {
+   "contracts-finder": {
+    "changed": 0,
+    "days_complete": 0,
+    "days_failed": 0,
+    "days_partial": 0,
+    "errors": [],
+    "new": 0,
+    "pages": 0,
+    "quarantined": 0,
+    "releases_fetched": 0,
+    "unchanged": 0
+   },
+   "find-a-tender": {
+    "changed": 0,
+    "days_complete": 0,
+    "days_failed": 0,
+    "days_partial": 0,
+    "errors": [],
+    "new": 0,
+    "pages": 0,
+    "quarantined": 0,
+    "releases_fetched": 0,
+    "unchanged": 0
+   }
+  },
+  "started_at": "2026-12-20T23:56:29Z"
+ },
+ {
   "finished_at": "2026-12-20T20:19:56Z",
   "mode": "backfill",
   "requests": 0,
@@ -1886,37 +1918,5 @@
    }
   },
   "started_at": "2026-12-01T03:15:55Z"
- },
- {
-  "finished_at": "2026-11-30T17:03:17Z",
-  "mode": "daily",
-  "requests": 47,
-  "sources": {
-   "contracts-finder": {
-    "changed": 0,
-    "days_complete": 7,
-    "days_failed": 0,
-    "days_partial": 1,
-    "errors": [],
-    "new": 182,
-    "pages": 12,
-    "quarantined": 0,
-    "releases_fetched": 631,
-    "unchanged": 449
-   },
-   "find-a-tender": {
-    "changed": 0,
-    "days_complete": 7,
-    "days_failed": 0,
-    "days_partial": 1,
-    "errors": [],
-    "new": 416,
-    "pages": 34,
-    "quarantined": 0,
-    "releases_fetched": 2841,
-    "unchanged": 2425
-   }
-  },
-  "started_at": "2026-11-30T16:59:46Z"
  }
 ]
