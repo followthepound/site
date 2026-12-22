@@ -1,31 +1,27 @@
 {
  "coverage": {
   "contracts-finder": {
-   "complete_days": 2911,
+   "complete_days": 2912,
    "earliest_complete": "2019-01-01",
    "endpoint": "https://www.contractsfinder.service.gov.uk/Published/Notices/OCDS/Search",
    "failed_days": [],
    "floor": "2019-01-01",
    "label": "Contracts Finder",
-   "latest_complete": "2026-12-20",
-   "partial_days": [
-    "2026-12-21"
-   ],
-   "releases_listed": 607925,
+   "latest_complete": "2026-12-21",
+   "partial_days": [],
+   "releases_listed": 608006,
    "window_basis": "publication date"
   },
   "find-a-tender": {
-   "complete_days": 2180,
+   "complete_days": 2181,
    "earliest_complete": "2021-01-01",
    "endpoint": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages",
    "failed_days": [],
    "floor": "2021-01-01",
    "label": "Find a Tender",
-   "latest_complete": "2026-12-20",
-   "partial_days": [
-    "2026-12-21"
-   ],
-   "releases_listed": 367465,
+   "latest_complete": "2026-12-21",
+   "partial_days": [],
+   "releases_listed": 367703,
    "window_basis": "last-updated date"
   }
  },
@@ -20411,11 +20407,11 @@
      "window_end": "2026-12-21T00:00:00Z"
     },
     "2026-12-21": {
-     "fetched_at": "2026-12-21T13:03:48Z",
-     "pages": 1,
-     "releases": 54,
-     "status": "partial",
-     "window_end": "2026-12-21T13:03:48Z"
+     "fetched_at": "2026-12-22T02:27:06Z",
+     "pages": 2,
+     "releases": 135,
+     "status": "complete",
+     "window_end": "2026-12-22T00:00:00Z"
     }
    }
   },
@@ -35682,14 +35678,14 @@
      "window_end": "2026-12-21T00:00:00Z"
     },
     "2026-12-21": {
-     "fetched_at": "2026-12-21T13:06:51Z",
-     "pages": 3,
-     "releases": 248,
-     "status": "partial",
-     "window_end": "2026-12-21T13:06:51Z"
+     "fetched_at": "2026-12-22T02:27:10Z",
+     "pages": 5,
+     "releases": 486,
+     "status": "complete",
+     "window_end": "2026-12-22T00:00:00Z"
     }
    }
   }
  },
- "updated_at": "2026-12-21T18:16:01Z"
+ "updated_at": "2026-12-22T02:27:27Z"
 }
