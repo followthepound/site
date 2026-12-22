@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "publisher": "Office for National Statistics",
-  "generated_from": "2026-12-21T19:23:32.266977+00:00",
+  "generated_from": "2026-12-22T17:09:54.493644+00:00",
   "year_definition": "Calendar year: 1 January to 31 December",
   "note": "ANBV/ANLP measure central government CURRENT receipts/expenditure, not total public sector income/spending. Do not subtract them to infer fiscal deficit. HF6X is a debt ratio, not a sum. Incomplete years are flagged.",
   "series": {
@@ -301,19 +301,19 @@
           "year": "2025",
           "months": 12,
           "complete": true,
-          "value": 94.2,
+          "value": 94.1,
           "unit": "% GDP",
           "method": "last available monthly observation",
           "last_period": "2025 DEC"
         },
         {
           "year": "2026",
-          "months": 10,
+          "months": 11,
           "complete": false,
           "value": 95.8,
           "unit": "% GDP",
           "method": "last available monthly observation",
-          "last_period": "2026 OCT"
+          "last_period": "2026 NOV"
         }
       ]
     },
@@ -478,7 +478,7 @@
           "year": "2014",
           "months": 12,
           "complete": true,
-          "value": 621794000000,
+          "value": 621800000000,
           "unit": "GBP",
           "method": "sum of available monthly observations",
           "last_period": "2014 DEC"
@@ -487,7 +487,7 @@
           "year": "2015",
           "months": 12,
           "complete": true,
-          "value": 644153000000,
+          "value": 644152000000,
           "unit": "GBP",
           "method": "sum of available monthly observations",
           "last_period": "2015 DEC"
@@ -496,7 +496,7 @@
           "year": "2016",
           "months": 12,
           "complete": true,
-          "value": 679582000000,
+          "value": 679588000000,
           "unit": "GBP",
           "method": "sum of available monthly observations",
           "last_period": "2016 DEC"
@@ -505,7 +505,7 @@
           "year": "2017",
           "months": 12,
           "complete": true,
-          "value": 717776000000,
+          "value": 717781000000,
           "unit": "GBP",
           "method": "sum of available monthly observations",
           "last_period": "2017 DEC"
@@ -523,7 +523,7 @@
           "year": "2019",
           "months": 12,
           "complete": true,
-          "value": 759431000000,
+          "value": 759437000000,
           "unit": "GBP",
           "method": "sum of available monthly observations",
           "last_period": "2019 DEC"
@@ -532,7 +532,7 @@
           "year": "2020",
           "months": 12,
           "complete": true,
-          "value": 721015000000,
+          "value": 720980000000,
           "unit": "GBP",
           "method": "sum of available monthly observations",
           "last_period": "2020 DEC"
@@ -541,7 +541,7 @@
           "year": "2021",
           "months": 12,
           "complete": true,
-          "value": 811991000000,
+          "value": 811994000000,
           "unit": "GBP",
           "method": "sum of available monthly observations",
           "last_period": "2021 DEC"
@@ -550,7 +550,7 @@
           "year": "2022",
           "months": 12,
           "complete": true,
-          "value": 920567000000,
+          "value": 920566000000,
           "unit": "GBP",
           "method": "sum of available monthly observations",
           "last_period": "2022 DEC"
@@ -559,7 +559,7 @@
           "year": "2023",
           "months": 12,
           "complete": true,
-          "value": 985539000000,
+          "value": 985532000000,
           "unit": "GBP",
           "method": "sum of available monthly observations",
           "last_period": "2023 DEC"
@@ -568,7 +568,7 @@
           "year": "2024",
           "months": 12,
           "complete": true,
-          "value": 1019857000000,
+          "value": 1018756000000,
           "unit": "GBP",
           "method": "sum of available monthly observations",
           "last_period": "2024 DEC"
@@ -577,19 +577,19 @@
           "year": "2025",
           "months": 12,
           "complete": true,
-          "value": 1091722000000,
+          "value": 1091603000000,
           "unit": "GBP",
           "method": "sum of available monthly observations",
           "last_period": "2025 DEC"
         },
         {
           "year": "2026",
-          "months": 10,
+          "months": 11,
           "complete": false,
-          "value": 983346000000,
+          "value": 1074887000000,
           "unit": "GBP",
           "method": "sum of available monthly observations",
-          "last_period": "2026 OCT"
+          "last_period": "2026 NOV"
         }
       ]
     },
@@ -745,7 +745,7 @@
           "year": "2013",
           "months": 12,
           "complete": true,
-          "value": 653149000000,
+          "value": 653153000000,
           "unit": "GBP",
           "method": "sum of available monthly observations",
           "last_period": "2013 DEC"
@@ -754,7 +754,7 @@
           "year": "2014",
           "months": 12,
           "complete": true,
-          "value": 667684000000,
+          "value": 667688000000,
           "unit": "GBP",
           "method": "sum of available monthly observations",
           "last_period": "2014 DEC"
@@ -772,7 +772,7 @@
           "year": "2016",
           "months": 12,
           "complete": true,
-          "value": 676220000000,
+          "value": 676222000000,
           "unit": "GBP",
           "method": "sum of available monthly observations",
           "last_period": "2016 DEC"
@@ -781,7 +781,7 @@
           "year": "2017",
           "months": 12,
           "complete": true,
-          "value": 690957000000,
+          "value": 690961000000,
           "unit": "GBP",
           "method": "sum of available monthly observations",
           "last_period": "2017 DEC"
@@ -844,7 +844,7 @@
           "year": "2024",
           "months": 12,
           "complete": true,
-          "value": 1013077000000,
+          "value": 1013088000000,
           "unit": "GBP",
           "method": "sum of available monthly observations",
           "last_period": "2024 DEC"
@@ -853,19 +853,19 @@
           "year": "2025",
           "months": 12,
           "complete": true,
-          "value": 1085255000000,
+          "value": 1084892000000,
           "unit": "GBP",
           "method": "sum of available monthly observations",
           "last_period": "2025 DEC"
         },
         {
           "year": "2026",
-          "months": 10,
+          "months": 11,
           "complete": false,
-          "value": 953260000000,
+          "value": 1044643000000,
           "unit": "GBP",
           "method": "sum of available monthly observations",
-          "last_period": "2026 OCT"
+          "last_period": "2026 NOV"
         }
       ]
     }
