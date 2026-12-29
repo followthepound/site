@@ -1,31 +1,27 @@
 {
  "coverage": {
   "contracts-finder": {
-   "complete_days": 2918,
+   "complete_days": 2919,
    "earliest_complete": "2019-01-01",
    "endpoint": "https://www.contractsfinder.service.gov.uk/Published/Notices/OCDS/Search",
    "failed_days": [],
    "floor": "2019-01-01",
    "label": "Contracts Finder",
-   "latest_complete": "2026-12-27",
-   "partial_days": [
-    "2026-12-28"
-   ],
+   "latest_complete": "2026-12-28",
+   "partial_days": [],
    "releases_listed": 608243,
    "window_basis": "publication date"
   },
   "find-a-tender": {
-   "complete_days": 2187,
+   "complete_days": 2188,
    "earliest_complete": "2021-01-01",
    "endpoint": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages",
    "failed_days": [],
    "floor": "2021-01-01",
    "label": "Find a Tender",
-   "latest_complete": "2026-12-27",
-   "partial_days": [
-    "2026-12-28"
-   ],
-   "releases_listed": 368987,
+   "latest_complete": "2026-12-28",
+   "partial_days": [],
+   "releases_listed": 368992,
    "window_basis": "last-updated date"
   }
  },
@@ -20460,11 +20456,11 @@
      "window_end": "2026-12-28T00:00:00Z"
     },
     "2026-12-28": {
-     "fetched_at": "2026-12-28T14:24:18Z",
+     "fetched_at": "2026-12-29T03:16:25Z",
      "pages": 1,
      "releases": 0,
-     "status": "partial",
-     "window_end": "2026-12-28T14:24:18Z"
+     "status": "complete",
+     "window_end": "2026-12-29T00:00:00Z"
     }
    }
   },
@@ -35780,14 +35776,14 @@
      "window_end": "2026-12-28T00:00:00Z"
     },
     "2026-12-28": {
-     "fetched_at": "2026-12-28T14:26:59Z",
+     "fetched_at": "2026-12-29T03:16:25Z",
      "pages": 1,
-     "releases": 4,
-     "status": "partial",
-     "window_end": "2026-12-28T14:26:59Z"
+     "releases": 9,
+     "status": "complete",
+     "window_end": "2026-12-29T00:00:00Z"
     }
    }
   }
  },
- "updated_at": "2026-12-28T19:29:12Z"
+ "updated_at": "2026-12-29T03:16:33Z"
 }
