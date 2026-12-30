@@ -8,8 +8,10 @@
    "floor": "2019-01-01",
    "label": "Contracts Finder",
    "latest_complete": "2026-12-29",
-   "partial_days": [],
-   "releases_listed": 608269,
+   "partial_days": [
+    "2026-12-30"
+   ],
+   "releases_listed": 608283,
    "window_basis": "publication date"
   },
   "find-a-tender": {
@@ -20,8 +22,10 @@
    "floor": "2021-01-01",
    "label": "Find a Tender",
    "latest_complete": "2026-12-29",
-   "partial_days": [],
-   "releases_listed": 369137,
+   "partial_days": [
+    "2026-12-30"
+   ],
+   "releases_listed": 369204,
    "window_basis": "last-updated date"
   }
  },
@@ -20421,53 +20425,60 @@
      "window_end": "2026-12-23T00:00:00Z"
     },
     "2026-12-23": {
-     "fetched_at": "2026-12-29T13:36:00Z",
+     "fetched_at": "2026-12-30T12:53:17Z",
      "pages": 1,
      "releases": 41,
      "status": "complete",
      "window_end": "2026-12-24T00:00:00Z"
     },
     "2026-12-24": {
-     "fetched_at": "2026-12-29T13:36:01Z",
+     "fetched_at": "2026-12-30T12:53:19Z",
      "pages": 1,
      "releases": 35,
      "status": "complete",
      "window_end": "2026-12-25T00:00:00Z"
     },
     "2026-12-25": {
-     "fetched_at": "2026-12-29T13:36:02Z",
+     "fetched_at": "2026-12-30T12:53:20Z",
      "pages": 1,
      "releases": 0,
      "status": "complete",
      "window_end": "2026-12-26T00:00:00Z"
     },
     "2026-12-26": {
-     "fetched_at": "2026-12-29T13:36:02Z",
+     "fetched_at": "2026-12-30T12:53:20Z",
      "pages": 1,
      "releases": 0,
      "status": "complete",
      "window_end": "2026-12-27T00:00:00Z"
     },
     "2026-12-27": {
-     "fetched_at": "2026-12-29T13:36:02Z",
+     "fetched_at": "2026-12-30T12:53:20Z",
      "pages": 1,
      "releases": 0,
      "status": "complete",
      "window_end": "2026-12-28T00:00:00Z"
     },
     "2026-12-28": {
-     "fetched_at": "2026-12-29T13:36:02Z",
+     "fetched_at": "2026-12-30T12:53:20Z",
      "pages": 1,
      "releases": 0,
      "status": "complete",
      "window_end": "2026-12-29T00:00:00Z"
     },
     "2026-12-29": {
-     "fetched_at": "2026-12-30T07:23:09Z",
+     "fetched_at": "2026-12-30T12:53:20Z",
      "pages": 1,
      "releases": 26,
      "status": "complete",
      "window_end": "2026-12-30T00:00:00Z"
+    },
+    "2026-12-30": {
+     "fetched_at": "2026-12-30T12:53:20Z",
+     "pages": 1,
+     "releases": 14,
+     "status": "partial",
+     "window_end": "2026-12-30T12:53:20Z"
     }
    }
   },
@@ -35748,56 +35759,63 @@
      "window_end": "2026-12-23T00:00:00Z"
     },
     "2026-12-23": {
-     "fetched_at": "2026-12-29T13:36:16Z",
+     "fetched_at": "2026-12-30T12:53:21Z",
      "pages": 5,
      "releases": 498,
      "status": "complete",
      "window_end": "2026-12-24T00:00:00Z"
     },
     "2026-12-24": {
-     "fetched_at": "2026-12-29T13:36:26Z",
+     "fetched_at": "2026-12-30T12:53:32Z",
      "pages": 3,
      "releases": 225,
      "status": "complete",
      "window_end": "2026-12-25T00:00:00Z"
     },
     "2026-12-25": {
-     "fetched_at": "2026-12-29T13:36:31Z",
+     "fetched_at": "2026-12-30T12:53:37Z",
      "pages": 1,
      "releases": 0,
      "status": "complete",
      "window_end": "2026-12-26T00:00:00Z"
     },
     "2026-12-26": {
-     "fetched_at": "2026-12-29T13:36:31Z",
+     "fetched_at": "2026-12-30T12:53:38Z",
      "pages": 1,
      "releases": 0,
      "status": "complete",
      "window_end": "2026-12-27T00:00:00Z"
     },
     "2026-12-27": {
-     "fetched_at": "2026-12-29T13:36:31Z",
+     "fetched_at": "2026-12-30T12:53:38Z",
      "pages": 1,
      "releases": 2,
      "status": "complete",
      "window_end": "2026-12-28T00:00:00Z"
     },
     "2026-12-28": {
-     "fetched_at": "2026-12-29T13:36:32Z",
+     "fetched_at": "2026-12-30T12:53:38Z",
      "pages": 1,
      "releases": 9,
      "status": "complete",
      "window_end": "2026-12-29T00:00:00Z"
     },
     "2026-12-29": {
-     "fetched_at": "2026-12-30T07:23:10Z",
+     "fetched_at": "2026-12-30T12:53:38Z",
      "pages": 2,
      "releases": 145,
      "status": "complete",
      "window_end": "2026-12-30T00:00:00Z"
+    },
+    "2026-12-30": {
+     "fetched_at": "2026-12-30T12:53:41Z",
+     "pages": 1,
+     "releases": 67,
+     "status": "partial",
+     "window_end": "2026-12-30T12:53:41Z"
     }
    }
   }
  },
- "updated_at": "2026-12-30T07:23:36Z"
+ "updated_at": "2026-12-30T12:53:51Z"
 }
